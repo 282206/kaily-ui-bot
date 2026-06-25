@@ -204,14 +204,16 @@ export function KailyChatWidget() {
 
   return (
     <>
-      <button
-        type="button"
-        className="chat-launcher"
-        aria-label="Open JioMart Assistant"
-        onClick={() => setIsOpen(true)}
-      >
-        <MessageCircle size={24} />
-      </button>
+      {!isOpen && (
+        <button
+          type="button"
+          className="chat-launcher"
+          aria-label="Open JioMart Assistant"
+          onClick={() => setIsOpen(true)}
+        >
+          <MessageCircle size={24} />
+        </button>
+      )}
 
       {isOpen && (
         <section className="chat-widget" aria-label="JioMart Assistant chat">
